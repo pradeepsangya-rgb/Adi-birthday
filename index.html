@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy 10th Birthday Aadi! | Play Bold</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --rcb-red: #cc0000;
+            --rcb-gold: #c6a059;
+            --rcb-black: #000000;
+            --rcb-dark-red: #8b0000;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background: var(--rcb-black);
+            color: white;
+            overflow-x: hidden;
+            cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/1992/svg" width="32" height="32" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="gold" stroke="red" stroke-width="2"/><line x1="2" y1="12" x2="22" y2="12" stroke="red" stroke-width="1"/></svg>'), auto;
+        }
+
+        .cricket-font {
+            font-family: 'Bebas+Neue', cursive;
+            letter-spacing: 0.05em;
+            font-style: italic;
+        }
+
+        .rcb-gradient {
+            background: linear-gradient(135deg, var(--rcb-black) 0%, var(--rcb-dark-red) 100%);
+        }
+
+        .hero-section {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.9)), 
+                        url('https://images.unsplash.com/photo-1531415074968-036ba1b575da?q=80&w=2070&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .gold-glow {
+            text-shadow: 0 0 20px rgba(198, 160, 89, 0.6);
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(198, 160, 89, 0.2);
+            border-radius: 24px;
+        }
+
+        .photo-frame {
+            position: relative;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            border: 4px solid var(--rcb-gold);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.8);
+            overflow: hidden;
+        }
+
+        .photo-frame:hover {
+            transform: scale(1.03);
+            border-color: #ffffff;
+            box-shadow: 0 0 30px rgba(204, 0, 0, 0.6);
+        }
+
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 177.77%; /* 9:16 Aspect Ratio */
+            height: 0;
+            overflow: hidden;
+            border-radius: 16px;
+            background: #000;
+        }
+
+        .video-wrapper video {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            object-fit: cover;
+        }
+
+        .play-bold-stripe {
+            height: 12px;
+            background: repeating-linear-gradient(
+                45deg,
+                var(--rcb-red),
+                var(--rcb-red) 20px,
+                var(--rcb-gold) 20px,
+                var(--rcb-gold) 40px
+            );
+        }
+
+        .gold-text {
+            background: linear-gradient(to bottom, #f9f295, #e0aa3e, #b8860b, #e0aa3e, #f9f295);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .rcb-btn {
+            background: var(--rcb-red);
+            border: 2px solid var(--rcb-gold);
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .rcb-btn:hover {
+            background: var(--rcb-gold);
+            color: var(--rcb-black);
+            transform: translateY(-5px) skewX(-10deg);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="play-bold-stripe w-full sticky top-0 z-50"></div>
+
+    <!-- Hero Section -->
+    <section class="hero-section min-h-screen flex flex-col items-center justify-center text-center px-4 relative">
+        <div class="z-10">
+            <h2 class="cricket-font text-3xl md:text-5xl mb-4 text-white animate__animated animate__fadeInDown tracking-[0.2em]">
+                Stay fearless, stay passionate… just like King Kohli
+            </h2>
+            <h1 class="cricket-font text-8xl md:text-[11rem] leading-none mb-6 gold-text gold-glow animate__animated animate__zoomIn font-black">
+                Happy Birthday King Aadi
+			<br>
+			<br>
+            </h1>
+			
+		
+            <p class="text-xl md:text-3xl max-w-3xl mx-auto animate__animated animate__fadeInUp delay-1s text-gray-200 font-light tracking-wide italic">
+			
+                To the future Captain of Team India! May your year be <br>
+                filled with boundaries, sixes, and a century of happiness.
+            </p>
+        </div>
+
+        <div class="mt-16 animate__animated animate__bounce infinite z-10">
+            <a href="#video" class="rcb-btn text-white px-12 py-4 rounded-sm font-black text-xl skew-x-[-12deg] shadow-2xl block uppercase tracking-widest text-center">
+                Watch Highlights
+            </a>
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section id="video" class="py-24 px-4 rcb-gradient relative">
+        <div class="max-w-xl mx-auto text-center">
+            <div class="inline-block border-b-4 border-gold-500 mb-8">
+                <h2 class="cricket-font text-6xl text-white italic">THE CHAMPION IN ACTION</h2>
+            </div>
+            <div class="relative group">
+                <div class="absolute -inset-4 bg-gradient-to-r from-red-600 to-yellow-500 rounded-3xl blur opacity-30"></div>
+                <div class="video-container relative border-4 border-gold-600/50 rounded-2xl overflow-hidden shadow-[0_0_50px_rgba(204,0,0,0.4)] bg-black">
+                    <div class="video-wrapper">
+                        <video 
+                            id="birthdayVideo"
+                            controls 
+                            muted
+                            playsinline 
+                            webkit-playsinline
+                            preload="metadata"
+                            poster="IMG_20241031_193512930_MF_PORTRAIT.jpg"
+                        >
+                            <source src="20230321_125122.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                </div>
+            </div>
+            <p class="mt-10 cricket-font text-3xl text-yellow-500 tracking-tighter">"EYE ON THE BALL. HEART ON THE SLEEVE."</p>
+        </div>
+    </section>
+
+    <!-- Virat Kohli Inspiration Section -->
+    <section class="py-32 bg-black overflow-hidden relative border-y border-red-900/50">
+        <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-16 items-center">
+            <div class="animate__animated animate__fadeInLeft">
+                <div class="flex items-center gap-4 mb-6">
+                    <div class="h-1 w-12 bg-red-600"></div>
+                    <span class="cricket-font text-red-500 text-2xl tracking-widest uppercase">The Inspiration</span>
+                </div>
+                <h2 class="cricket-font text-7xl md:text-8xl text-white mb-8 italic leading-tight">KING <span class="gold-text">KOHLI</span></h2>
+                <p class="text-xl text-gray-300 mb-10 leading-relaxed font-light italic border-l-4 border-red-600 pl-6">
+                    "Aadi, you play with the same fire and intensity as the King himself. In the world of cricket, being bold isn't just a slogan—it's how you live."
+                </p>
+                
+                <div class="flex items-center gap-8">
+                    <div class="w-24 h-24 rounded-full bg-red-600 flex flex-col items-center justify-center text-white border-4 border-gold-600 shadow-lg">
+                        <span class="text-xs font-bold">LEGEND</span>
+                        <span class="text-4xl font-black">18</span>
+                    </div>
+                    <div class="w-24 h-24 rounded-full bg-black flex flex-col items-center justify-center text-white border-4 border-red-600 shadow-lg">
+                        <span class="text-xs font-bold">ROOKIE</span>
+                        <span class="text-4xl font-black">10</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="relative animate__animated animate__fadeInRight">
+                <div class="photo-frame rounded-2xl overflow-hidden group">
+                    <img src="https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?q=80&w=2000&auto=format&fit=crop" class="w-full h-[550px] object-cover transition-transform duration-700 group-hover:scale-110" alt="Virat Kohli Style">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent"></div>
+                    <div class="absolute bottom-8 left-8">
+                        <p class="cricket-font text-5xl text-white gold-glow italic">THE KOHLI WAY</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Aadi's Gallery Section -->
+    <section id="gallery" class="py-32 px-4 bg-[#050505]">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-20">
+                <h2 class="cricket-font text-7xl text-white italic mb-4">GALLERY OF <span class="text-red-600">GREATNESS</span></h2>
+                <p class="text-gold-500 tracking-[0.3em] font-bold">AADI'S FIRST DECADE • 2016-2026</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="photo-frame h-[500px]">
+                    <img src="IMG_20241031_193504797_MF_PORTRAIT.jpg" class="w-full h-full object-cover" alt="Aadi 1">
+                </div>
+                <div class="photo-frame h-[500px] md:translate-y-12">
+                    <img src="IMG_20241028_150028196_MF_PORTRAIT.jpg" class="w-full h-full object-cover" alt="Aadi 2">
+                </div>
+                <div class="photo-frame h-[500px]">
+                    <img src="IMG_20240104_215830054.jpg" class="w-full h-full object-cover" alt="Aadi 3">
+                </div>
+                <div class="photo-frame h-[500px] md:translate-y-12">
+                    <img src="IMG_20240104_202527475.jpg" class="w-full h-full object-cover" alt="Aadi 4">
+                </div>
+                <div class="photo-frame h-[500px]">
+                    <img src="20230323_170058.jpg" class="w-full h-full object-cover" alt="Aadi 5">
+                </div>
+                <div class="photo-frame h-[500px] md:translate-y-12">
+                    <img src="IMG_20240104_215840371.jpg" class="w-full h-full object-cover" alt="Aadi 6">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RCB Scoreboard Section -->
+    <section class="py-32 px-4 relative">
+        <div class="max-w-5xl mx-auto">
+            <div class="glass-card p-10 md:p-16 border-2 border-gold-600/30 relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-red-600/10 rounded-full blur-3xl"></div>
+                
+                <h2 class="cricket-font text-5xl text-center mb-16 text-white tracking-widest italic uppercase">Match Stats: Aadi vs The World</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+                    <div>
+                        <p class="text-gold-500 font-bold mb-2 uppercase text-sm">Age (Not Out)</p>
+                        <p class="text-8xl font-black cricket-font text-white italic">10<span class="text-red-600">*</span></p>
+                    </div>
+                    <div class="border-x border-white/10 px-4">
+                        <p class="text-gold-500 font-bold mb-2 uppercase text-sm">Team</p>
+                        <p class="text-6xl font-black cricket-font text-white italic mt-2">RCB<br><span class="text-2xl text-red-600">PLAY BOLD</span></p>
+                    </div>
+                    <div>
+                        <p class="text-gold-500 font-bold mb-2 uppercase text-sm">Status</p>
+                        <p class="text-6xl font-black cricket-font text-green-500 italic mt-4">LEGENDARY</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-20 text-center bg-black border-t-2 border-gold-900/30">
+        <div class="mb-8">
+            <h2 class="cricket-font text-6xl gold-text italic">AADI #18</h2>
+            <p class="text-gray-500 tracking-[0.5em] text-xs uppercase mt-2">Next Season: Entering the Double Digits</p>
+        </div>
+        <div class="flex justify-center items-center gap-6">
+            <div class="h-[2px] w-24 bg-red-700"></div>
+            <img src="https://www.google.com/s2/favicons?domain=royalchallengers.com&sz=64" class="w-10 h-10 grayscale opacity-50" alt="RCB Logo">
+            <div class="h-[2px] w-24 bg-red-700"></div>
+        </div>
+    </footer>
+
+    <!-- Celebration Button -->
+    <div class="fixed bottom-10 right-10 z-50">
+        <button id="confettiBtn" class="group relative">
+            <div class="absolute -inset-2 bg-gold-600 rounded-full blur opacity-0 group-hover:opacity-100 transition duration-300"></div>
+            <div class="relative bg-gradient-to-br from-red-600 to-red-800 text-white w-20 h-20 rounded-full flex items-center justify-center shadow-[0_0_30px_rgba(204,0,0,0.5)] border-4 border-gold-600 hover:scale-110 active:scale-90 transition-all duration-300">
+                <svg class="w-10 h-10 text-gold-200" fill="currentColor" viewBox="0 0 20 20">
+                    <path d="M11 3a1 1 0 10-2 0v1a1 1 0 102 0V3zM15.657 5.757a1 1 0 00-1.414-1.414l-.707.707a1 1 0 001.414 1.414l.707-.707zM18 10a1 1 0 01-1 1h-1a1 1 0 110-2h1a1 1 0 011 1zM5.05 6.464A1 1 0 106.464 5.05l-.707-.707a1 1 0 00-1.414 1.414l.707.707zM5 10a1 1 0 01-1 1H3a1 1 0 110-2h1a1 1 0 011 1zM8 16v-1a1 1 0 112 0v1a1 1 0 11-2 0zM13 16v-1a1 1 0 112 0v1a1 1 0 11-2 0zM16.464 14.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zM4.343 14.95l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 111.414 1.414z" />
+                </svg>
+            </div>
+        </button>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script>
+        const triggerConfetti = () => {
+            const end = Date.now() + (3 * 1000);
+            const colors = ['#cc0000', '#c6a059', '#ffffff'];
+
+            (function frame() {
+                confetti({
+                    particleCount: 5,
+                    angle: 60,
+                    spread: 55,
+                    origin: { x: 0 },
+                    colors: colors
+                });
+                confetti({
+                    particleCount: 5,
+                    angle: 120,
+                    spread: 55,
+                    origin: { x: 1 },
+                    colors: colors
+                });
+
+                if (Date.now() < end) {
+                    requestAnimationFrame(frame);
+                }
+            }());
+        };
+
+        const btn = document.getElementById('confettiBtn');
+        if(btn) {
+            btn.addEventListener('click', (e) => {
+                e.preventDefault();
+                triggerConfetti();
+            });
+        }
+
+        window.addEventListener('load', () => {
+            const v = document.getElementById('birthdayVideo');
+            if(v) v.volume = 0.5;
+            
+            setTimeout(() => {
+                confetti({
+                    particleCount: 100,
+                    spread: 70,
+                    origin: { y: 0.6 },
+                    colors: ['#cc0000', '#c6a059', '#ffffff']
+                });
+            }, 800);
+        });
+    </script>
+</body>
+</html>
